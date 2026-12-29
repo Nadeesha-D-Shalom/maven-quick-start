@@ -1,0 +1,17 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 25115 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ----------------< clinic.programming:maven-quick-start >----------------
+[INFO] Building maven-quick-start 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- dependency:3.11.0:tree (default-cli) @ maven-quick-start ---
+[INFO] clinic.programming:maven-quick-start:jar:1.0
+[INFO] \- org.apache.commons:commons-lang3:jar:3.22.0:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.255 s
+[INFO] Finished at: 2026-12-29T13:40:23+05:30
+[INFO] ------------------------------------------------------------------------
